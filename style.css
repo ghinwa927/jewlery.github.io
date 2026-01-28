@@ -1,0 +1,1275 @@
+*{
+    margin: 0px;
+    padding: 0px;;
+}
+
+body{
+    margin: 0px;
+    padding:0px ;
+}
+
+/*-----------------------------------------------INDEX PAGE CSS--------------------------------------------------------*/
+  .menu-bar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #d4af37;
+    overflow: hidden;
+    display: flex;
+    justify-content: center; /* Center the menu */
+    align-items: center; /* Align vertically */
+}
+
+.menu-bar li {
+    margin: 0;
+}
+
+.menu-bar li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.menu-bar li a:hover {
+    background-color: whitesmoke;
+    color: #d4af37;
+}
+
+#questions{
+     text-align: center;
+     padding:10px;
+}
+
+/* Header Image */
+#fontimg {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Collections Section */
+#collection {
+    padding: 10px;
+    color: #333;
+}
+
+.jewelry-container {
+    display: flex;
+    gap:120px;
+    padding: 20px; /* Optional: Add padding for spacing inside the div */
+    border-radius: 10px; /* Optional: Rounded corners for aesthetics */
+    margin-left: 0px;
+}
+
+
+/* Individual items (image + text) */
+.men-item, .women-item {
+    background-color: #d4af37;
+    display: flex;
+    flex-direction: column; /* Stack image and text vertically */
+    align-items: center; /* Center align image and text */
+}
+
+/* Image styles */
+.menpic {
+    gap:40px;
+    width: 500px;
+    height: 500px;
+    border-radius: 8px;
+    object-fit: cover; /* Ensure images maintain aspect ratio */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Text styles */
+.men-text {
+    margin-top: 10px; /* Add space between image and text */
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    color: #333;
+    text-align: center;
+    cursor: pointer;
+    background-color: #f7f7f7;
+    padding: 10px 15px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+/* Hover effect for text */
+.men-text:hover {
+    background-color: #eaeaea;
+    color: #d4af37;
+}
+
+
+
+
+/* Social Icons Section */
+#icons {
+    text-align: center;
+    padding: 20px;
+}
+
+.icon, .ficon {
+    font-size: 40px;
+    color: #d4af37;
+    margin: 0 10px;
+    transition: all 0.3s ease;
+}
+
+.icon:hover, .ficon:hover {
+    color: #111;
+}
+
+/* Footer Section */
+#footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    border-top: 2px solid #d4af37;
+}
+
+
+#footer p:hover {
+    color: #d4af37;
+}
+
+/* WhatsApp Icon */
+#watts {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1000;
+}
+
+.icon i {
+    font-size: 32px;
+    color: #d4af37;
+    transition: all 0.3s ease;
+}
+
+.icon:hover i {
+    color: #111;
+}
+
+#wicons{
+    background-color:#d4af37; 
+    width: 100%; 
+    height: 40px;
+}
+
+#loginwicon{
+    color: white;
+     margin-left: 85%; 
+     padding: 10px; 
+     font-size: 20px;
+}
+
+#cartwicon{
+    color: white; 
+    font-size: 20px; 
+    margin-left: 20px;   
+    cursor: pointer; 
+    position: relative; 
+    z-index: 10;
+}
+  
+
+/*------------------------------------------LOGIN PAGE----------------------------------------------------------------------*/
+
+#logo {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 3rem;
+    font-weight: bold;
+    font-family: 'Georgia', serif;
+}
+
+#logo a:hover {
+    color: #ffd700; 
+    text-shadow: 0px 2px 8px rgba(255, 215, 0, 0.8); /* Glowing effect */
+}
+
+/* Form Container */
+div {
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.9); 
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Form Title */
+div b {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Input Fields Styling */
+form {
+    margin-top: 20px;
+}
+
+form input[type="text"],
+form input[type="password"] {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border 0.3s ease;
+}
+
+form input[type="text"]:focus,
+form input[type="password"]:focus {
+    border: 1px solid #ffd700; /* Gold border on focus */
+    outline: none;
+    box-shadow: 0px 0px 5px #ffd700;
+}
+
+/* Submit Button Styling */
+form input[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background-color: #ffd700;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form input[type="submit"]:hover {
+    background-color: #e6b800; 
+}
+
+/* Registration Prompt Styling */
+#registrationchoice {
+    margin-top: 20px;
+    font-size: 1rem;
+    color: #666;
+}
+
+#registrationchoice a {
+    color: #1d1b1b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#registrationchoice a:hover {
+    color: #ffd700; 
+    text-decoration: underline;
+}
+
+
+  /*---------------------------------------------------MEN PAGE CSS--------------------------------------------------------*/
+
+  #fontimg{
+    padding:0px;
+    margin: 0px;
+    width:100%;
+    height: 350px;
+    
+}
+
+#login{
+    background-color: #333;
+    margin: 0%;
+    height: 50px;
+}
+
+#login ul li{
+    list-style-type: none;
+}
+
+#login li a{
+    color: white;
+    margin-left: 80%;
+    cursor: pointer;
+    text-decoration: none;
+    display: block;
+    padding:14px 20px;
+}
+
+#login a:hover{
+    background-color: #111;
+    display: inline-block;
+}
+
+.ss{
+    background-color: #333;
+}
+
+#licons i{
+    color:black;
+}
+
+#licons{
+    width: 100%;
+    height: 20px;
+    background-color: black;
+}
+
+/*-------------------------------------------------REGISTRATION PAGE CSS--------------------------------------------------------------*/
+#rh1 {
+    font-size: 3rem;
+    color: #D4AF37; 
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+    margin-left: 260px;
+}
+
+/* Registration Form Container */
+#registrationform {
+    background: #ffffff; 
+    border: 2px solid #D4AF37; 
+    border-radius: 10px;
+    padding: 30px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Form Title */
+#regi {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Form Labels */
+#RL {
+    display: block;
+    text-align: left;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+/* Input Fields */
+#rform input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    background: #FAF9F7; 
+    color: #333;
+    transition: border 0.3s ease;
+}
+
+#rform input:focus {
+    outline: none;
+    border-color: #D4AF37; 
+    box-shadow: 0 0 5px rgba(212, 175, 55, 0.5); 
+}
+
+/* Submit Button */
+#submitR {
+    background: linear-gradient(to right, #D4AF37, #C5A15A); 
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s ease, transform 0.2s;
+}
+
+#submitR:hover {
+    background: linear-gradient(to right, #C5A15A, #D4AF37); 
+    transform: scale(1.05); /* Subtle scaling effect */
+}
+ 
+/*-------------------------------------------------MEN BRACELET PAGE CSS------------------------------------------------------*/
+
+.bracelet {
+    display: inline-block;
+    margin: 10px;
+    text-align: center;
+}
+.bracelet img {
+    width: 150px;
+    height: auto;
+    border-radius: 8px;
+}
+
+/*------------------------------------------------ABOUTUS PAGE CSS----------------------------------------------------------*/
+
+#header {
+    width: 100%; 
+    background-color: #d4af37; 
+    padding: 20px; 
+    box-sizing: border-box; 
+}
+
+#logo {
+    background-color: whitesmoke; 
+    font-size: 2.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+#logo a {
+    color: black;
+    text-decoration: none;
+}
+
+#logo a:hover{
+    color:#111;
+}
+
+/* Video Section */
+#indexvideo {
+    margin: 40px auto;
+    text-align: center;
+    margin-top: 80px;
+}
+
+#indexvideo iframe {
+    width: 600px;
+    height: 500px;
+    margin-left: 90px;
+    border-radius: 12px; 
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Main Paragraph Section */
+#indexpara {
+    max-width: 900px;
+    margin: 40px auto;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+    text-align: center;
+    padding: 0 20px;
+}
+
+#indexpara br {
+    margin-bottom: 10px;
+}
+
+/* About Us Section (Values) */
+#abouth2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #333;
+    margin: 60px 0 30px;
+    font-weight: bold;
+}
+
+#aboutusul {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+#valuesul {
+    list-style-type: none;
+    font-size: 1.3rem;
+    color: #555;
+}
+
+#valuesul li {
+    font-weight: 600;
+    padding: 10px 0;
+    border-bottom: 2px solid #d4af37; /* Gold line under each value for elegance */
+    transition: transform 0.3s ease-in-out;
+}
+
+#valuesul li:hover {
+    transform: translateY(-5px); /* Slight lift effect on hover */
+    color: #d4af37; /* Gold hover effect */
+}
+
+/* Footer Styling */
+#aboutusf {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 30px;
+    margin-top: 60px;
+}
+
+#aboutusf h3 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+#aboutusf p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+#aboutusf a {
+    text-decoration: none;
+    color: #d4af37;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#aboutusf a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/*------------------------------------------------Send Email page css--------------------------------------------------------*/
+
+.contact-form-container {
+    background: #ffffff; 
+    color: #555; 
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); 
+    max-width: 500px; 
+    margin: 40px auto; 
+    text-align: center;
+    border: 2px solid #D4AF37;
+}
+
+/* Title Styling */
+.contact-form-container h1 {
+    font-size: 2rem; 
+    margin-bottom: 10px;
+    color: #D4AF37; 
+}
+
+/* Subtitle Styling */
+.contact-form-container p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    color: #777;
+}
+
+/* Label Styling */
+.contact-form-container label {
+    display: block;
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    color: #333; 
+}
+
+/* Input and Textarea Styling */
+.contact-form-container input,
+.contact-form-container textarea {
+    width: 100%; 
+    padding: 10px;
+    margin-bottom: 20px; 
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+    font-size: 1rem; 
+    background: #FAF9F7; 
+    color: #333; 
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form-container input:focus,
+.contact-form-container textarea:focus {
+    outline: none; 
+    border-color: #D4AF37; 
+    box-shadow: 0 0 5px rgba(212, 175, 55, 0.5); 
+}
+
+/* Button Styling */
+.contact-form-container button {
+    width: 100%; 
+    background: linear-gradient(to right, #D4AF37, #C5A15A); 
+    color: #fff; 
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px; 
+    font-size: 1.1rem; 
+    font-weight: bold;
+    cursor: pointer; 
+    transition: background 0.3s ease-in-out, transform 0.2s; 
+}
+
+.contact-form-container button:hover {
+    background: linear-gradient(to right, #C5A15A, #D4AF37); 
+    transform: scale(1.05); 
+}
+
+
+/*-----------------------------------------------------Shopping cart--------------------------------------------------*/
+
+/* Container Styling */
+.cart-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #f9f9f9; 
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Header Styling */
+.cart-container h1 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+    font-family: 'Arial Black', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Table Styling */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.cart-table th, 
+.cart-table td {
+    padding: 15px;
+    text-align: left;
+    font-size: 1rem;
+    color: #555;
+    border-bottom: 1px solid #ddd;
+}
+
+.cart-table th {
+    background: #34495e; 
+    color: #fff; 
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.cart-table td img {
+    width: 70px;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+.cart-table td {
+    vertical-align: middle;
+}
+
+/* Quantity Input Styling */
+.cart-table input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    text-align: center;
+    transition: border-color 0.3s ease;
+}
+
+.cart-table input[type="number"]:focus {
+    border-color: #e67e22; 
+    outline: none;
+    box-shadow: 0 0 5px rgba(230, 126, 34, 0.5); 
+}
+
+/* Remove Button Styling */
+.cart-table button.remove-item {
+    background: #e74c3c; 
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s;
+}
+
+.cart-table button.remove-item:hover {
+    background: #c0392b; 
+    transform: scale(1.1);
+}
+
+/* Cart Summary Styling */
+.cart-summary {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.cart-summary h3 {
+    font-size: 1.8rem;
+    color: #34495e; 
+    margin-bottom: 15px;
+    font-family: 'Arial Black', sans-serif;
+}
+
+.cart-summary p {
+    font-size: 1.1rem;
+    color: #555;
+    margin: 5px 0;
+}
+
+.cart-summary span {
+    font-weight: bold;
+    color: #2c3e50; 
+}
+
+/* Checkout Button Styling */
+.cart-summary button {
+    background: linear-gradient(45deg, #ffd700, #D4AF37); 
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease;
+
+}
+
+.cart-summary button:hover {
+    background: linear-gradient(45deg, #D4AF37, #ffd700); 
+    transform: scale(1.05);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    /* Table header and cell styling */
+    .cart-table th, 
+    .cart-table td {
+        font-size: 0.9rem; 
+        padding: 10px;
+    }
+
+    /* Cart Header */
+    .cart-container h1 {
+        font-size: 1.8rem;
+    }
+
+    .cart-summary h3 {
+        font-size: 1.5rem;
+    }
+
+    .cart-summary button {
+        width: 100%; 
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* General container styling */
+    .cart-container {
+        margin: 10px;
+        padding: 15px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        background: #fff;
+    }
+
+    /* Cart header styling */
+    .cart-container h1 {
+        font-size: 1.5rem;
+        text-align: center;
+        margin-bottom: 10px;
+        color: #002855;
+    }
+
+    /* Cart table styling for mobile */
+    .cart-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+    }
+
+    .cart-table td {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 0;
+        border-bottom: 1px solid #ddd;
+    }
+
+    /* Adjust table header styling */
+    .cart-table th {
+        font-size: 0.9rem;
+        text-align: left;
+        color: #002855;
+        font-weight: bold;
+        padding-bottom: 10px;
+    }
+
+    /* Product image styling */
+    .cart-table td img {
+        width: 60px;
+        height: 60px;
+        border-radius: 5px;
+        margin-right: 10px;
+    }
+
+    /* Product details */
+    .cart-table td div {
+        flex: 1;
+        font-size: 0.9rem;
+        color: #333;
+    }
+
+    /* Quantity input styling */
+    .cart-table input[type="number"] {
+        width: 50px;
+        padding: 5px;
+        font-size: 0.9rem;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        text-align: center;
+    }
+
+    /* Cart summary styling */
+    .cart-summary {
+        margin-top: 15px;
+        text-align: center;
+    }
+
+    .cart-summary h3 {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+        color: #002855;
+    }
+
+    .cart-summary p {
+        font-size: 1rem;
+        margin: 5px 0;
+        color: #555;
+    }
+
+    .cart-summary span {
+        font-weight: bold;
+        color: #333;
+    }
+
+    /* Checkout button styling */
+    .cart-summary button {
+        width: 100%;
+        padding: 12px;
+        font-size: 1rem;
+        font-weight: bold;
+        background: linear-gradient(to right, #002855, #004e89);
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.3s ease-in-out, transform 0.2s;
+    }
+
+    .cart-summary button:hover {
+        background: linear-gradient(to right, #004e89, #002855);
+        transform: scale(1.05);
+    }
+
+    /* Stacked layout for smaller screens */
+    .cart-table td {
+        flex-direction: column; 
+        align-items: flex-start;
+    }
+
+    .cart-table td img {
+        margin-bottom: 5px;
+    }
+
+    .cart-table td div {
+        text-align: left;
+    }
+
+    /* Adjusted text alignment for the last column */
+    .cart-table td:last-child {
+        text-align: right;
+    }
+}
+
+
+
+
+
+/*---------------------------------------------------------------------Tablet Size--------------------------------------------------------------------------*/
+
+@media (max-width: 768px) {
+    /* For Tablets */
+    .menu-bar {
+        flex-direction: column;
+    }
+
+    .menu-bar li a {
+        padding: 10px 15px;
+    }
+
+    #fontimg {
+        max-height: 400px; 
+    }
+
+    .jewelry-container {
+       gap: 10px;
+       display: block;
+    }
+
+    .menpic {
+        width: 300px;
+        height: 280px; 
+    }
+
+    #logo {
+        font-size: 2.5rem; 
+    }
+
+    div {
+        padding: 30px;
+    }
+
+    form input[type="text"],
+    form input[type="password"] {
+        padding: 12px; 
+        font-size: 0.9rem;
+    }
+
+    form input[type="submit"] {
+        padding: 12px;
+        font-size: 1rem;
+    }
+
+    #registrationchoice {
+        font-size: 0.9rem; 
+    }
+
+    #rh1 {
+        font-size: 2.5rem; 
+        margin-left: 0; 
+    }
+
+    #registrationform {
+        padding: 20px; 
+    }
+
+    #regi {
+        font-size: 1.8rem; 
+    }
+
+    #rform input {
+        padding: 8px; 
+        font-size: 0.95rem; 
+    }
+
+    #submitR {
+        padding: 10px; 
+        font-size: 0.95rem;
+    }
+
+    #rh1 {
+        font-size: 2.5rem; 
+        margin-left: 0; 
+    }
+
+    #registrationform {
+        padding: 20px; 
+    }
+
+    #regi {
+        font-size: 1.8rem; 
+    }
+
+    #rform input {
+        padding: 8px; 
+        font-size: 0.95rem; 
+    }
+
+    #submitR {
+        padding: 10px; 
+        font-size: 0.95rem;
+    }
+
+    #logo {
+        font-size: 2rem; 
+    }
+
+    #indexvideo iframe {
+        width: 400px; 
+        height: 500px; 
+    }
+
+    #indexpara {
+        font-size: 1rem; 
+        padding: 0 15px;
+    }
+
+    #abouth2 {
+        font-size: 2rem; 
+    }
+
+    #valuesul li {
+        font-size: 1.1rem; 
+    }
+
+    #aboutusf h3 {
+        font-size: 1.6rem; 
+    }
+
+    #aboutusf p {
+        font-size: 1rem; 
+    }
+
+    .contact-form-container {
+        padding: 20px; 
+        margin: 20px auto; 
+    }
+
+    .contact-form-container h1 {
+        font-size: 1.8rem; 
+    }
+
+    .contact-form-container p {
+        font-size: 0.95rem;
+    }
+
+    .contact-form-container input,
+    .contact-form-container textarea {
+        padding: 8px; 
+        font-size: 0.95rem; 
+    }
+
+    .contact-form-container button {
+        padding: 8px 12px; 
+        font-size: 1rem; 
+    }
+
+}
+
+
+
+
+/*----------------------------------------------------------------Mobile Size----------------------------------------------------------------------------------*/
+
+@media (max-width: 500px) {
+    /* For Phones */
+
+    /*index*/
+    .menu-bar {
+        flex-direction: column;
+    }
+
+    .menu-bar li a {
+        padding: 8px 10px;
+        font-size: 0.9rem; 
+    }
+
+    #fontimg {
+        max-height: 300px;
+    }
+
+    .jewelry-container {
+        display: block;
+
+    }
+
+    .menpic {
+        width: 280px; 
+        height: 280px;
+    }
+
+    .men-text {
+        font-size: 1rem; 
+    }
+
+    #icons {
+        padding: 10px; 
+    }
+
+    .icon, .ficon {
+        font-size: 30px; 
+    }
+
+    #questions {
+        margin: 20px 10px; 
+    }
+
+    #footer {
+        padding: 10px; 
+    }
+
+    #watts {
+        right: 15px;
+        bottom: 15px; 
+    }
+
+    .icon i {
+        font-size: 24px; 
+    }
+
+    #wicons{
+        background-color:#d4af37; 
+        width: 100%; 
+        height: 40px;
+    }
+    
+    #loginwicon{
+        color: white;
+         margin-left: 70%; 
+         padding: 10px; 
+         font-size: 20px;
+    }
+    
+    #cartwicon{
+        color: white; 
+        font-size: 20px; 
+        margin-left: 20px;   
+        cursor: pointer; 
+        position: relative; 
+        z-index: 10;
+    }
+    
+/* login*/
+    #logo {
+        font-size:20px; 
+        margin-top: 30px;
+        width: 300px;
+    }
+
+    div {
+        padding: 20px; 
+        width: 300px;
+    }
+
+    form input[type="text"],
+    form input[type="password"] {
+        padding: 10px; 
+        font-size: 0.85rem;
+        width: 200px;
+    }
+
+    form input[type="submit"] {
+        padding: 10px;
+        font-size: 0.95rem;
+        width: 200px;
+    }
+
+    #registrationchoice {
+        font-size: 0.8rem; 
+    }
+
+    /*register*/
+    #rh1 {
+        font-size: 2rem; 
+        margin-left: 0; 
+    }
+
+    #registrationform {
+        padding: 15px; 
+    }
+
+    #regi {
+        font-size: 1.6rem; 
+    }
+
+    #rform input {
+        padding: 6px; 
+        font-size: 0.9rem;
+    }
+
+    #submitR {
+        padding: 8px; 
+        font-size: 0.9rem; 
+    }
+
+    #rh1 {
+        font-size: 2rem; 
+        margin-left: 0; 
+    }
+
+    /*about us*/
+    #logo {
+        font-size: 1.8rem;
+    }
+
+    #indexvideo {
+        margin-top: 40px; 
+    }
+
+    #indexvideo iframe{
+        width: 350px;
+        height: 200px;
+        border-radius: 12px; 
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    #indexpara {
+        font-size: 0.95rem; 
+        line-height: 1.6; 
+    }
+
+    #abouth2 {
+        font-size: 1.8rem; 
+    }
+
+    #valuesul li {
+        font-size: 1rem; 
+        padding: 8px 0; 
+    }
+
+    #aboutusf h3 {
+        font-size: 1.4rem; 
+    }
+
+    #aboutusf p {
+        font-size: 0.9rem; 
+    }
+
+    .contact-form-container {
+        padding: 15px; 
+        width: 90%; 
+    }
+
+    .contact-form-container h1 {
+        font-size: 1.5rem; 
+    }
+
+    .contact-form-container p {
+        font-size: 0.9rem; 
+    }
+
+    .contact-form-container input,
+    .contact-form-container textarea {
+        padding: 6px; 
+        font-size: 0.9rem; 
+        
+    }
+
+    .contact-form-container button {
+        padding: 6px 10px; 
+        font-size: 0.9rem; 
+    }
+    .cart-container {
+        padding: 10px; 
+        margin: 20px 10px;
+    }
+
+    .cart-container h1 {
+        font-size: 1.8rem; 
+        margin-bottom: 15px;
+    }
+
+  
+
+}
+

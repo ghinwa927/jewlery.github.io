@@ -1,0 +1,135 @@
+[
+    {
+        "id": 1,
+        "type": "Bracelet",
+        "imageurl": "1men.webp",
+        "stock": 7,
+        "color": "silver"
+    },
+    {
+        "id": 2,
+        "type": "Bracelet",
+        "imageurl": "2men.jpg",
+        "stock": 55,
+        "color": "silver"
+    },
+    {
+        "id": 3,
+        "type": "Bracelet",
+        "imageurl": "4men.jpeg",
+        "stock": 9,
+        "color": "silver"
+    },
+    {
+        "id": 4,
+        "type": "Bracelet",
+        "imageurl": "3men.webp",
+        "stock": 18,
+        "color": "silver"
+    },
+    {
+        "id": 5,
+        "type": "Necklace",
+        "imageurl": "14men.webp",
+        "stock": 6,
+        "color": "silver"
+    },
+    {
+        "id": 6,
+        "type": "Bracelet",
+        "imageurl": "5men.jpg",
+        "stock": 11,
+        "color": "silver"
+    },
+    {
+        "id": 7,
+        "type": "Bracelet",
+        "imageurl": "6men.jpg",
+        "stock": 15,
+        "color": "gold"
+    },
+    {
+        "id": 8,
+        "type": "Bracelet",
+        "imageurl": "7men.jpg",
+        "stock": 10,
+        "color": "gold"
+    },
+    {
+        "id": 9,
+        "type": "Bracelet",
+        "imageurl": "8men.jpg",
+        "stock": 50,
+        "color": "silver"
+    },
+    {
+        "id": 10,
+        "type": "Necklace",
+        "imageurl": "16men.jpg",
+        "stock": 30,
+        "color": "gold"
+    },
+    {
+        "id": 11,
+        "type": "Ring",
+        "imageurl": "20men.jpg",
+        "stock": 12,
+        "color": "silver"
+    },
+    {
+        "id": 12,
+        "type": "Ring",
+        "imageurl": "22men.jpg",
+        "stock": 22,
+        "color": "gold"
+    },
+    {
+        "id": 13,
+        "type": "Bracelet",
+        "imageurl": "11men.jpg",
+        "stock": 10,
+        "color": "black"
+    },
+    {
+        "id": 14,
+        "type": "Bracelet",
+        "imageurl": "12men.jpg",
+        "stock": 15,
+        "color": "black"
+    },
+    {
+        "id": 15,
+        "type": "Bracelet",
+        "imageurl": "13men.jpg",
+        "stock": 17,
+        "color": "black"
+    },
+    {
+        "id": 16,
+        "type": "Necklace",
+        "imageurl": "15men.webp",
+        "stock": 26,
+        "color": "silver"
+    },
+    {
+        "id": 17,
+        "type": "Ring",
+        "imageurl": "21men.jpg",
+        "stock": 51,
+        "color": "silver"
+    },
+    {
+        "id": 18,
+        "type": "Ring",
+        "imageurl": "23men.jpg",
+        "stock": 30,
+        "color": "black"
+    },
+    {
+        "id": 19,
+        "type": "ring",
+        "imageurl": "24men.webp",
+        "stock": 3,
+        "color": "Silver"
+    }
+]
